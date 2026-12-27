@@ -38,4 +38,4 @@ Please cite the dissertation if you use the data.
 
 ## Use of AI
 
-The code was designed by uthor and written by Claude (Anthropic).
+The code was designed and written by Claude (Anthropic). The goal and needs were laid out by author
